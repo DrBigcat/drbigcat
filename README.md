@@ -15,3 +15,7 @@
 
 - GitHub 与开源协作（2026年12月起步）
 - AI 工具与智能体（agents）
+
+## 📫 联系方式 / Contact
+
+- Email: drbigcat@foxmail.com
